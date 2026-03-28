@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#d95550"/>
+  <title>Pomodoro Timer</title>
+
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="manifest" href="manifest.json"/>
+</head>
+<body>
+  <main class="container">
+    <h1>🍅 Pomodoro Timer</h1>
+
+    <section class="card">
+      <div class="settings">
+        <label>
+          Tempo Pomodoro (min)
+          <input type="number" id="pomodoroInput" min="1" value="25" />
+        </label>
+
+        <label>
+          Tempo de descanso (min)
+          <input type="number" id="breakInput" min="1" value="5" />
+        </label>
+      </div>
+
+      <div class="mode-box">
+        <p id="modeLabel">Modo atual: Pomodoro</p>
+        <h2 id="timeDisplay">25:00</h2>
+
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="startPauseBtn">Iniciar</button>
+        <button id="resetBtn">Reiniciar</button>
+        <button id="switchModeBtn">Trocar modo</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Frase carregada via fetch</h3>
+      <p id="quoteText">A carregar...</p>
+    </section>
+
+    <section class="card">
+      <h3>Histórico</h3>
+      <p>Total de sessões concluídas: <span id="sessionCount">0</span></p>
+      <ul id="historyList"></ul>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
